@@ -69,6 +69,7 @@ class LaboratoryWork1 {
         return value;
     }
 
+
     private static void task1() {
         System.out.println("\n====================");
         System.out.println("Проверка принадлежности точки заштрихованной области");
