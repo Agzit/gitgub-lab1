@@ -2,7 +2,7 @@ import java.math.BigDecimal;
 import java.math.MathContext;
 import java.math.RoundingMode;
 
-public class task2 {
+public class past1_task2 {
 
     public static void main(String[] args) {
 
